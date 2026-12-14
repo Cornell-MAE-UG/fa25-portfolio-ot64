@@ -1,7 +1,7 @@
 ---
 layout: project
-title: MAE 4300 Engineering Ethics Essay
-description: A Holistic Analysis of the Boeing 737 Max Incident
+title: MAE 4272 Wind Turbine Blade
+description: A summary of our custom wind turbine blade.
 technologies: [Google Docs]
 image: /assets/images/blade-geometry.png
 ---
@@ -26,4 +26,11 @@ We chose a NACA 4412 airfoil for its high lift at low speeds. Using a computatio
 We tested the blade in the lab at two fan settings, about 4.7 m/s and 6 m/s. A magnetic particle brake applied increasing load while we recorded torque and rotation rate, and we used those measurements to calculate power (torque × angular speed) and build power curves. We compared our blade against a benchmark blade from the class. At 4.7 m/s, our blade peaked at 0.27 W, about 25% below the benchmark's 0.361 W. At 6 m/s, power rose to 1.08 W, which supported our hypothesis that higher wind speed produces more power. The highest torque we measured was 0.70 N-cm, about one fifth of the brake's limit, so every constraint was met. Our model overpredicted power by roughly a factor of 20, which taught us to validate models against measurements early.
 
 ![Printed blades](images/blade-photos.png)
-*Figure 2. Our 3D printed blade
+*Figure 2. Our 3D printed blade*
+
+![Power curves](images/power-curve.png)
+*Figure 3. Power versus rotation rate for our design and the benchmark blade at about 4.7 m/s.*
+
+## My Contribution
+
+I defined the project objectives, constraints, and hypothesis, and I analyzed our test data to compare predicted and measured performance. I also wrote the results discussion and reflection, including how we would improve a second iteration. I helped test our blade during the designated testing period and wrote the preliminary experimental protocol.
